@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+
+My Name is Toma Sinanski. I'm a junior at Lane Tech in Chicago, Illinois. I love riding fixed gear and mountain bikes. I play water polo and am also on a swim team.
 <!--
 **TomaSinanski/TomaSinanski** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
